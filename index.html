@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IoTTool Desktop 下载</title>
+  <meta name="description" content="IoTTool Desktop 跨平台嵌入式调试客户端下载页面。">
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0e0e11;
+      --panel: rgba(24, 24, 27, .78);
+      --panel-2: rgba(32, 32, 36, .78);
+      --line: rgba(255, 255, 255, .10);
+      --text: #f4f4f5;
+      --muted: #a1a1aa;
+      --blue: #60a5fa;
+      --green: #34d399;
+      --orange: #ff9b6b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at 18% 12%, rgba(108, 63, 245, .24), transparent 30rem),
+        radial-gradient(circle at 82% 10%, rgba(96, 165, 250, .18), transparent 26rem),
+        linear-gradient(135deg, #0e0e11 0%, #15151a 58%, #101013 100%);
+    }
+    a { color: inherit; }
+    .wrap { width: min(1120px, calc(100% - 40px)); margin: 0 auto; }
+    header { padding: 28px 0 0; }
+    .nav { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+    .brand { display: flex; align-items: center; gap: 12px; font-weight: 800; letter-spacing: -.02em; }
+    .brand img { width: 42px; height: 42px; border-radius: 12px; background: rgba(255,255,255,.06); padding: 5px; }
+    .nav-links { display: flex; gap: 10px; flex-wrap: wrap; }
+    .nav-links a { text-decoration: none; color: var(--muted); border: 1px solid transparent; padding: 8px 10px; border-radius: 10px; }
+    .nav-links a:hover { color: var(--text); border-color: var(--line); background: rgba(255,255,255,.05); }
+    .hero { display: grid; grid-template-columns: 1.08fr .92fr; gap: 34px; align-items: center; padding: 72px 0 44px; }
+    .eyebrow { color: var(--green); font-size: 13px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+    h1 { margin: 14px 0 16px; font-size: clamp(42px, 6vw, 76px); line-height: .95; letter-spacing: -.06em; }
+    .lead { margin: 0; max-width: 700px; color: var(--muted); font-size: 18px; line-height: 1.75; }
+    .actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 28px; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: 0 18px; border-radius: 14px; text-decoration: none; font-weight: 800; border: 1px solid var(--line); background: rgba(255,255,255,.06); }
+    .btn.primary { color: #071018; background: linear-gradient(135deg, #93c5fd, #34d399); border-color: transparent; }
+    .btn:hover { transform: translateY(-1px); }
+    .card { border: 1px solid var(--line); background: var(--panel); border-radius: 28px; box-shadow: 0 28px 80px rgba(0,0,0,.30); backdrop-filter: blur(18px); }
+    .preview { min-height: 360px; padding: 28px; display: grid; place-items: center; position: relative; overflow: hidden; }
+    .preview::before { content: ""; position: absolute; inset: 18px; border: 1px solid var(--line); border-radius: 22px; background: linear-gradient(180deg, rgba(255,255,255,.06), transparent); }
+    .preview img { width: min(72%, 330px); position: relative; filter: drop-shadow(0 22px 45px rgba(0,0,0,.45)); }
+    .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; padding: 18px 0 64px; }
+    .feature { padding: 22px; background: var(--panel-2); border: 1px solid var(--line); border-radius: 22px; }
+    .feature h3 { margin: 0 0 10px; font-size: 16px; }
+    .feature p { margin: 0; color: var(--muted); line-height: 1.7; font-size: 14px; }
+    .download { margin-bottom: 72px; padding: 24px; }
+    .download h2 { margin: 0 0 10px; }
+    .download p { color: var(--muted); line-height: 1.7; }
+    .release-list { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 18px; }
+    footer { color: var(--muted); border-top: 1px solid var(--line); padding: 24px 0 36px; font-size: 13px; }
+    @media (max-width: 860px) { .hero, .grid { grid-template-columns: 1fr; } .hero { padding-top: 44px; } }
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <nav class="nav">
+      <div class="brand"><img src="assets/logo.svg" alt="IoTTool Logo"><span>IoTTool Desktop</span></div>
+      <div class="nav-links">
+        <a href="docs/changelog.md">更新日志</a>
+        <a href="docs/user-guide.md">使用说明</a>
+        <a href="https://github.com/Rocoer7/iottool-desktop-release/releases">全部下载</a>
+      </div>
+    </nav>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <div>
+        <div class="eyebrow">Desktop Debug Console</div>
+        <h1>面向嵌入式调试的跨平台客户端</h1>
+        <p class="lead">IoTTool Desktop 正在将网页端通信调试、MQTT、MCP 配置等能力复刻为 macOS / Windows 客户端。当前公开仓库只提供安装包、说明文档和更新日志，不包含私有源码。</p>
+        <div class="actions">
+          <a class="btn primary" href="https://github.com/Rocoer7/iottool-desktop-release/releases/download/v0.1.0-build018/IoTTool-0.1.0-build018-macOS-arm64.dmg">下载 macOS ARM64 DMG</a>
+          <a class="btn" href="https://github.com/Rocoer7/iottool-desktop-release/releases/tag/v0.1.0-build018">查看 Release</a>
+        </div>
+      </div>
+      <div class="card preview"><img src="assets/logo.svg" alt="IoTTool Desktop"></div>
+    </section>
+    <section class="grid">
+      <article class="feature"><h3>通信调试</h3><p>保留网页端 V2 的三栏调试工作台，面向串口、TCP、UDP 数据收发和指令管理。</p></article>
+      <article class="feature"><h3>MQTT</h3><p>提供连接配置、通信数据、订阅列表等桌面端布局，后续继续完善 Broker 调试体验。</p></article>
+      <article class="feature"><h3>MCP Agent</h3><p>规划原生支持 MCP，让 AI Agent 能调用桌面端主要功能并完成自动化调试。</p></article>
+    </section>
+    <section class="card download">
+      <h2>当前测试包：V0.1.0.001(260524) / build018</h2>
+      <p>macOS ARM64 包已提供。Windows 包后续通过私有源码仓库 GitHub Actions Windows Runner 构建后发布到这里。</p>
+      <div class="release-list">
+        <a class="btn primary" href="https://github.com/Rocoer7/iottool-desktop-release/releases/download/v0.1.0-build018/IoTTool-0.1.0-build018-macOS-arm64.dmg">DMG</a>
+        <a class="btn" href="https://github.com/Rocoer7/iottool-desktop-release/releases/download/v0.1.0-build018/IoTTool-0.1.0-build018-macOS-arm64.app.zip">APP ZIP</a>
+        <a class="btn" href="https://github.com/Rocoer7/iottool-desktop-release/releases/download/v0.1.0-build018/IoTTool-0.1.0-build018-macOS-arm64.sha256">SHA256</a>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">© 2026 IoTTool Desktop. Public release repository, no source code included.</footer>
+</body>
+</html>

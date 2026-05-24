@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-54 -48 533 486" role="img" aria-labelledby="title desc">
+  <title id="title">Animated login characters logo mark with safe padding</title>
+  <desc id="desc">Four simple geometric characters extracted as a vector logo mark from the animated login page design.</desc>
+  <!--
+    Source inspiration: https://github.com/guohaolian/animatedlogin
+    README states MIT License. Verify source and upstream reference licensing before commercial logo/trademark use.
+  -->
+  <defs>
+    <style>
+      .ink { fill: #2d2d2d; }
+      .white { fill: #ffffff; }
+      .purple { fill: #6c3ff5; }
+      .orange { fill: #ff9b6b; }
+      .yellow { fill: #e8d754; }
+    </style>
+  </defs>
+
+  <!-- Back characters -->
+  <path class="purple" d="M106 20H256Q266 20 266 30L240 390H70L96 30Q96 20 106 20Z" />
+  <path class="ink" d="M241 100H340Q348 100 348 108L335 390H220L233 108Q233 100 241 100Z" />
+
+  <!-- Front characters -->
+  <path class="orange" d="M0 390L0 315C0 251.5 51.5 200 115 200C178.5 200 230 251.5 230 315L230 390Z" />
+  <path class="yellow" d="M290 390L290 242.5C290 205.2 320.2 175 357.5 175C394.8 175 425 205.2 425 242.5L425 390Z" />
+
+  <!-- Purple eyes -->
+  <circle class="white" cx="146" cy="69" r="9" />
+  <circle class="white" cx="192" cy="69" r="9" />
+  <circle class="ink" cx="149" cy="73" r="3.5" />
+  <circle class="ink" cx="195" cy="73" r="3.5" />
+
+  <!-- Black eyes -->
+  <circle class="white" cx="266" cy="140" r="8" />
+  <circle class="white" cx="310" cy="140" r="8" />
+  <circle class="ink" cx="268.5" cy="143.5" r="3" />
+  <circle class="ink" cx="312.5" cy="143.5" r="3" />
+
+  <!-- Orange eyes -->
+  <circle class="ink" cx="88" cy="296" r="6" />
+  <circle class="ink" cx="128" cy="296" r="6" />
+
+  <!-- Yellow face -->
+  <circle class="ink" cx="348" cy="221" r="6" />
+  <circle class="ink" cx="380" cy="221" r="6" />
+  <rect class="ink" x="330" y="263" width="50" height="4" rx="2" />
+</svg>

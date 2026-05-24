@@ -1,0 +1,15 @@
+{
+  "name": "IoTTool Desktop",
+  "version": "0.1.0",
+  "build": "018",
+  "channel": "internal-test",
+  "releasedAt": "2026-05-24",
+  "releaseTag": "v0.1.0-build018",
+  "releaseUrl": "https://github.com/Rocoer7/iottool-desktop-release/releases/tag/v0.1.0-build018",
+  "macosArm64": {
+    "dmg": "https://github.com/Rocoer7/iottool-desktop-release/releases/download/v0.1.0-build018/IoTTool-0.1.0-build018-macOS-arm64.dmg",
+    "appZip": "https://github.com/Rocoer7/iottool-desktop-release/releases/download/v0.1.0-build018/IoTTool-0.1.0-build018-macOS-arm64.app.zip",
+    "sha256": "https://github.com/Rocoer7/iottool-desktop-release/releases/download/v0.1.0-build018/IoTTool-0.1.0-build018-macOS-arm64.sha256"
+  },
+  "windowsX64": null
+}
